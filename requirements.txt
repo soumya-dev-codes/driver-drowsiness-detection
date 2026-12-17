@@ -1,0 +1,5 @@
+opencv-python
+dlib-bin==20.0.1.post1
+pygame
+scipy
+imutils
